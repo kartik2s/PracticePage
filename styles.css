@@ -1,0 +1,154 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+}
+
+main {
+    display: flex;
+    gap: 16px;
+    max-width: 1200px;
+    height: 100vh;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+.image-container {
+    display: flex;
+    gap: 20px;
+}
+
+aside {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.header h1 {
+    color: rgb(30, 215, 30);
+}
+
+.pricing h1 {
+    color: rgb(30, 215, 30);
+}
+
+.variant {
+    img {
+        /* max-width: 8vw; */
+    }
+}
+
+.sizing {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin-top: 2rem;
+
+    p {
+        border: 2px solid grey;
+        border-radius: 8px;
+        cursor: pointer;
+        padding: 0.5rem;
+        text-align: center;
+    }
+}
+
+.button-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+button {
+    padding: 1rem;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+
+/* tablet */
+@media (width <=1279px) {
+
+    .image-container {
+        aside {
+            gap: 10px;
+
+            img {
+                width: 70px;
+            }
+        }
+    }
+
+    .center-image {
+        img {
+
+            width: 100%;
+        }
+    }
+
+    .content {
+        h1 {
+            font-size: 1.2 rem;
+        }
+
+        p {
+            font-size: 0.7rem;
+        }
+    }
+
+    .variant {
+        img {
+            width: 8vw;
+        }
+    }
+}
+
+/* mobile */
+@media (width <=768px) {
+    main {
+        display: flex;
+        flex-direction: column;
+        padding: 1rem;
+    }
+
+    .image-container {
+        aside {
+            gap: 10px;
+
+            img {
+                width: 12vw;
+            }
+        }
+    }
+
+    .center-image {
+        img {
+
+            width: 100%;
+        }
+    }
+
+    .content {
+        h1 {
+            font-size: 1.4rem;
+        }
+
+        p {
+            font-size: 0.9rem;
+        }
+    }
+
+    .variant {
+        img {
+            width: 20vw;
+        }
+    }
+}
